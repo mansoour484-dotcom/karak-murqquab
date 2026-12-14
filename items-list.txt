@@ -1,0 +1,304 @@
+قائمة أسماء الأصناف (انسخ الاسم كما هو وضعه داخل settings.json)
+
+== قهوة ساخنة ==
+قهوة مقطرة إثيوبية (حار)   |   Ethiopian Drip Coffee (Hot)
+قهوة مقطرة برازيلية (حار)   |   Brazilian Drip Coffee (Hot)
+كابتشينو   |   Cappuccino
+أمريكانو   |   Americano
+فلات وايت   |   Flat White
+لاتيه   |   Latte
+إسبريسو   |   Espresso
+كورتادو   |   Cortado
+هوت شوكليت   |   Hot Chocolate
+
+== شاي وقهوة ==
+شاي كشميري   |   Kashmiri Tea
+نسكافيه   |   Nescafé
+شاي ملكي   |   Malki Tea
+هورليكس بالحليب   |   Horlicks with Milk
+كورن فليكس   |   Corn Flakes
+كورن فليكس شوكو   |   Corn Flakes Choco
+حليب زعفران طازج   |   Fresh Saffron Milk
+شوكولاتة حارة   |   Hot Chocolate
+بوست بالحليب   |   Boost with Milk
+حبة الحمراء   |   Habbat Al Hamra
+سحلب   |   Sahlab
+قهوة تركية   |   Turkish Coffee
+قهوة سوداء نسكافيه   |   Black Coffee (Nescafé)
+شاي مسالا   |   Masala Tea
+شاي كرك   |   Karak Tea
+شاي أحمر   |   Red Tea
+شاي أخضر   |   Green Tea
+مشروب غازي   |   Soft Drink
+ماء   |   Water
+شاي كرك طازج – لتر   |   Fresh Karak Tea – 1 L
+شاي كرك طازج – لتران   |   Fresh Karak Tea – 2 L
+قهوة عربية – لتر   |   Arabic Coffee – 1 L
+
+== مشروبات باردة ==
+قهوة مقطرة إثيوبية (بارد)   |   Ethiopian Drip Coffee (Iced)
+قهوة مقطرة برازيلية (بارد)   |   Brazilian Drip Coffee (Iced)
+آيسد تي باشن فروت   |   Iced Passion Fruit Tea
+آيسد كركدي   |   Iced Hibiscus
+آيسد شوكليت   |   Iced Chocolate
+آيسد كوفي   |   Iced Coffee
+آيسد لاتيه   |   Iced Latte
+أمريكانو بارد   |   Iced Americano
+كولد برو   |   Cold Brew
+سيريل لاتيه   |   Cereal Latte
+أورنج إسبريسو تونيك   |   Orange Espresso Tonic
+ديرتي إسبريسو   |   Dirty Espresso
+أفوغاتو إسبريسو   |   Espresso Affogato
+ماتشا لاتيه   |   Matcha Latte
+ماتشا فراولة   |   Strawberry Matcha
+ماتشا كريمية   |   Creamy Matcha
+كوكونات كلاودي ماتشا   |   Coconut Cloudy Matcha
+بستاشيو لاتيه (حار / بارد)   |   Pistachio Latte (Hot / Iced)
+كلاود همبا (صغير / كبير)   |   Mango Cloudy (Small / Big)
+سموذي همبا (صغير / كبير)   |   Mango Smoothie (Small / Big)
+
+== آساي ==
+آساي كلاسك   |   Acai Classic
+آساي سموذي همبا (صغير / كبير)   |   Mango Acai Smoothie (Small / Big)
+آساي سموذي فول سوداني (صغير / كبير)   |   Peanut Butter Acai Smoothie (Small / Big)
+
+== ميلك شيك كراش ==
+شيك لوتس   |   Lotus Shake
+شيك كيندر   |   Kinder Shake
+فيريرو روشيه   |   Ferrero Rocher
+نوتيلا شيك   |   Nutella Shake
+سنيكرز شيك   |   Snickers Shake
+شيك فستق   |   Pistachio Shake
+هورليكس شيك   |   Horlicks Shake
+أوريو شيك   |   Oreo Shake
+جالكسي شيك   |   Galaxy Shake
+كيت كات شيك   |   KitKat Shake
+قهوة نسكافيه باردة   |   Nescafé Cold Coffee
+
+== عصائر خاصة ==
+فروتي خاص   |   Special Fruity
+أفوكادو ومانجو   |   Avocado & Mango
+تفاح وموز   |   Apple & Banana
+عبود   |   Abood
+كوكتيل   |   Cocktail
+كوكتيل كويتي   |   Cocktail Kuwaiti
+شوكو خاص   |   Choco Special
+جلكسي   |   Galaxy
+طبقات   |   Thabakath
+إمارات   |   Emarat
+50×50   |   50x50
+مانجو موز شفق   |   Mango Banana Shikuf
+ريل مدريد   |   Real Madrid
+ناري ناري   |   Nari Nari
+برج الإمارات   |   Burj Al Emarat
+ملكة   |   Queen
+صحية أفوكادو   |   Healthy Avocado
+ميامي   |   Miami
+جوافة   |   Guava
+
+== عصائر مشكلة ==
+برتقال + جزر   |   Orange + Carrot
+بطيخ + برتقال + جزر   |   Watermelon + Orange + Carrot
+شمندر   |   Beetroot
+شمندر + جزر   |   Beetroot + Carrot
+شمندر + برتقال + جزر   |   Beetroot + Orange + Carrot
+ليمون + زنجبيل   |   Lemon + Ginger
+بطيخ + نعناع   |   Watermelon + Mint
+تفاح + نعناع   |   Apple + Mint
+نارجيل + عنب   |   Coconut + Grape
+برتقال + رمان   |   Orange + Pomegranate
+تفاح كسترد   |   Custard Apple
+شيك النارجيل الهندي   |   Indian Coconut Shake
+بطول خمسة By Five   |   By Five
+برين بلين Purple Pine   |   Purple Pine
+رافع القوة Power Booster   |   Power Booster
+صودا ليمون   |   Lemon Soda
+روح أفزا   |   Rooh Afza
+فيمتو   |   Vimto
+
+== سلاش وموهيتو ==
+برتقال سلاش   |   Orange Slush
+بطيخ سلاش   |   Watermelon Slush
+بلو سكاي سلاش   |   Blue Sky Slush
+مانجو سلاش   |   Mango Slush
+موهيتو باشن   |   Passion Mojito
+موهيتو فراولة   |   Strawberry Mojito
+كوخ بيري   |   Koukh Berry
+ريد سكاي   |   Red Sky
+تفاحة   |   Apple
+ثررر   |   Thrrr
+بلو سكاي   |   Blue Sky
+في تي سي   |   VTC
+F16   |   F16
+سفن أب ليمون نعناع   |   7UP Lemon Mint
+دبل دارك   |   Double Dark
+صودا ليمون   |   Lemon Soda
+
+== حلويات وفواكه ==
+شوكولاتة ترافلز لندن (4 حبات)   |   London Chocolate Truffles (4 pcs)
+صحن فواكه   |   Fruit Plate
+أول ميلك   |   Awal Milk
+ميلك شيك فراولة / شوكولاتة / فانيلا / فستق   |   Milkshake (Strawberry / Chocolate / Vanilla / Pistachio)
+فروت بريكس مانجو   |   Fruit Brick – Mango
+فروت بريكس أناناس   |   Fruit Brick – Pineapple
+فروت بريكس رمان / ميكس   |   Fruit Brick – Pomegranate / Mix
+فروت بريكس بطيخ   |   Fruit Brick – Watermelon
+
+== جباتي رول ==
+دجاج خاص مرقب جباتي   |   Special Murqquab Chicken Jabati
+جبن بوك جباتي   |   Bok Cheese Jabati
+شكشوكة جباتي   |   Shakshouka Jabati
+مكس أجبان جباتي   |   Mixed Cheeses Jabati
+تركي مع جبن جباتي   |   Turkey with Cheese Jabati
+قيمر بالعسل جباتي   |   Qaymar with Honey Jabati
+نوتيلا جباتي   |   Nutella Jabati
+لبنة بالزعتر جباتي   |   Labneh with Za’atar Jabati
+نقانق جباتي   |   Sausage Jabati
+كيري بالعسل جباتي   |   Kiri with Honey Jabati
+بيض بالجبن جباتي   |   Egg with Cheese Jabati
+كرافت جباتي   |   Kraft Jabati
+أومليت جباتي   |   Omelette Jabati
+
+== باراثا سبوت ==
+باراتا دجاج ليمون   |   Chicken Lemon Paratha
+باراتا قطع دجاج   |   Nuggets Paratha
+باراتا روبيان جامبو   |   Jumbo Prawns Paratha
+باراتا فلافل   |   Falafel Paratha
+كيما باراتا   |   Keema Paratha
+باراتا كاجون   |   Cajun Paratha
+باراتا نقانق   |   Hotdog Paratha
+باراتا شيبس عمان   |   Oman Chips Paratha
+باراتا نوتيلا   |   Nutella Paratha
+باراتا بيض مسلوق   |   Boiled Egg Paratha
+باراتا كباب   |   Kabab Paratha
+نقانق شيبس عمان   |   Hotdog Omani Chips
+باراتا ببجي   |   PUBG Paratha
+باراتا زنجر   |   Zinger Paratha
+باراتا فرانسيسكو   |   Fransisco Paratha
+باراتا مترو زنجر   |   Metro Zinger Paratha
+باراتا مرقب خاص   |   Special Murqquab Paratha
+باراتا تكا   |   Tikka Paratha
+باراتا روبيان   |   Prawns Paratha
+ناشف (دجاج / لحم بقري)   |   Nashif (Chicken / Beef)
+باراتا شيلي   |   Chilli Paratha
+باراتا أومليت   |   Omelette Paratha
+دينامايت فرانسيسكو   |   Dynamite Fransisco
+باراتا إسبانية   |   Spanish Paratha
+
+== شاورما وفلافل ==
+فلافل خبز عربي   |   Arabic Bread Falafel
+شاورما دجاج   |   Chicken Shawarma
+فلافل صاروخ   |   Falafel Rocket
+شاورما صاروخ   |   Shawarma Rocket
+
+== راب ساندويش ==
+وجبة تويستر   |   Twister Meal
+تورتيلا حار   |   Tortilla Spicy
+راب الروبيان   |   Shrimp Wrap
+راب الشاورما   |   Shawarma Wrap
+راب زنجر   |   Zinger Wrap
+راب مطافي   |   Mathafi Wrap
+راب زنجر دينامايت   |   Dynamite Zinger Wrap
+تندوري عربي   |   Tandoori Arabic
+سيخ طاووق عربي   |   Sheesh Tawook Arabic
+
+== برجر ==
+برجر زنجر العملاق (حار / عادي)   |   Mega Zinger Burger (Spicy / Normal)
+برجر دبل دجاج   |   Chicken Double Burger
+زنجر برجر   |   Zinger Burger
+برجر كاجون   |   Cajun Burger
+برجر ناجتس   |   Nuggets Burger
+تندوري برجر   |   Tandoori Burger
+برجر روبيان   |   Shrimp Burger
+برجر هوت دوغ   |   Hotdog Burger
+
+== برجر ساندويش ==
+برجر لحم بقري مشوي طازج   |   Fresh Grilled Beef Burger
+لحم بقري مشوي مع مشروم   |   Grilled Beef with Mushroom
+برجر دجاج كرنشي   |   Crunchy Chicken Burger
+برجر دجاج / خضار / لحم بقري   |   Burger (Chicken / Veg / Beef)
+برجر زنجر   |   Zinker Burger
+برجر خليجي   |   Khaleej Burger
+برجر سيزار دجاج   |   Chicken Caesar Burger
+برجر دبل دجاج / لحم بقري   |   Double Burger (Chicken / Beef)
+
+== كومبو ساندويش ==
+كومبو روبيان جامبو   |   Jumbo Prawns Combo
+كومبو دجاج فيليه   |   Chicken Fillet Combo
+كومبو دجاج تكا   |   Chicken Tikka Combo
+كومبو كاجون   |   Cajun Combo
+كومبو دجاج ليمون   |   Chicken Lemon Combo
+كومبو زنجر دينامايت   |   Dynamite Zinker Combo
+
+== علب الكلوب ==
+كلوب سبيشل العائلة (12 قطعة)   |   Special Family Club (12 pcs)
+مكس بوكس كلوب   |   Mix Box Club
+كلوب زنجر   |   Zinker Club
+كلوب دجاج / لحم بقري / خضار   |   Club (Chicken / Beef / Veg)
+كلوب ببجي   |   PUBG Club
+كلوب الإمارات   |   Emirate Club
+كلوب نقانق   |   Hotdog Club
+كلوب العملاق   |   Mega Club
+كلوب لولو   |   Lulu Club
+كلوب مطافي   |   Mathafi Club
+كلوب دجاج تكا   |   Chicken Tikka Club
+
+== فطور وتوست ==
+توست مربى جبن   |   Cheese Jam Toast
+دجاج توست   |   Chicken Toast
+أومليت توست   |   Omelette Toast
+توست دجاج ليمون   |   Chicken Lemon Toast
+نقانق توست   |   Hotdog Toast
+توست بيض مسلوق   |   Boiled Egg Toast
+دجاج تكا توست   |   Chicken Tikka Toast
+
+== ركن الدايت ==
+كلوب خبز بني دجاج   |   Brown Bread Chicken Club
+كلوب خبز بني خضار   |   Brown Bread Veg Club
+ساندويتش محمص نقانق   |   Roasted Hotdog Sandwich
+ساندويتش نقانق كرسبي   |   Crispy Hotdog Sandwich
+ساندويتش دجاج خبز بني   |   Brown Bread Chicken Sandwich
+ساندويتش بيض خبز بني   |   Brown Bread Egg Sandwich
+ساندويتش جبن خبز بني   |   Brown Bread Cheese Sandwich
+
+== إندومي سبيشل ==
+إندومي روبيان   |   Rubiyan Indomie
+إندومي نقانق جبن   |   Cheese Hotdog Indomie
+إندومي خضار   |   Vegetable Indomie
+إندومي نقانق   |   Hotdog Indomie
+إندومي زنجر   |   Zinger Indomie
+إندومي دجاج شيلي   |   Chicken Chilli Indomie
+إندومي جبن   |   Cheese Indomie
+إندومي ناشف دجاج   |   Chicken Nashif Indomie
+إندومي عادي   |   Normal Indomie
+
+== ركن الدايناميت ==
+دجاج ديناميكي   |   Chicken Dynamite
+ويدجز مع دجاج كريسبي شيتوس   |   Wedges with Crispy Chicken & Cheetos
+بطاطا مشكل شيتوس مع صلصة خاصة   |   Mixed Potato Cheetos with Special Sauce
+بطاطا مقلية مع دجاج كريسبي   |   Fries with Crispy Chicken
+دينامايت موزاريلا ستيك   |   Dynamite Mozzarella Sticks
+حلقات بصل دينامايت   |   Dynamite Onion Rings
+دينامايت قطع دجاج   |   Dynamite Chicken Nuggets
+دينامايت بطاطا ويدجز   |   Dynamite Potato Wedges
+روبيان دينامايت   |   Dynamite Shrimps
+بطاطا مشكل مع جبن   |   Mixed Potato with Cheese
+بطاطا جبن مع هالابينو   |   Potato Cheese with Jalapeño
+بطاطا جبن شيتوس   |   Potato Cheese Cheetos
+ناجتس خاص   |   Special Nuggets
+
+== بلات سبيشل ==
+راب كات عربية   |   Rap Kat Arabic
+راب كات شيتوس   |   Rap Kat Cheetos
+شيتوس بوب كورن   |   Cheetos Popcorn
+هالبينوس شيدر   |   Jalapeños Cheddar
+دجاج دينامايت بوب كورن   |   Chicken Dynamite Popcorn
+موزاريلا ستيكس   |   Mozzarella Sticks
+
+== مرقب سبيشل ==
+زنجر كلاسيك   |   Zinker Classic
+سمبوسة + شاي   |   Samosa + Tea
+جبن بول (7 قطع)   |   Cheese Ball (7 pcs)
+دينامايت سمبوسة   |   Dynamite Samosa
+سمبوسة خلطة خاصة   |   Special Sauce Samosa
+
