@@ -348,7 +348,7 @@ function setLang(l){
   build();draw();
 }
 $("lg").onclick=function(){setLang(L=="ar"?"en":"ar")};
-var CU=null,SHEET_URL="",MAPS_KEY="",TYPE="",TBL=0,PM="",CG="",CD="",PIN=null,MAP=null,MK=null; // SHEET_URL: رابط Google Apps Script • MAPS_KEY: مفتاح Google Maps
+var CU=null,SHEET_URL="https://script.google.com/macros/s/AKfycbxLuorH9kIaPt6X1g3lmxQ-niDlS-i2qfSnJpjc1RmW5-HxExvns1uo8vz8s63kb9jT/exec",MAPS_KEY="",TYPE="",TBL=0,PM="",CG="",CD="",PIN=null,MAP=null,MK=null; // SHEET_URL: رابط Google Apps Script • MAPS_KEY: مفتاح Google Maps
 var DEL_FEE=5,FREE_OVER=90,OPEN=420,CLOSE=1410,DEL_OPEN=960; // رسوم التوصيل 5 • مجاني فوق 90 • الدوام 7:00-23:30 • التوصيل من 16:00 (بالدقائق، توقيت دبي)
 var CEN={lat:25.268,lng:55.323},RAD=1200; // مركز منطقة مرقب (دبي) ونطاق التوصيل بالمتر
 try{CU=JSON.parse(localStorage.getItem("cu")||"null")}catch(e){}
@@ -425,7 +425,7 @@ $("snd").onclick=function(){
   m+="\n"+bill(false);
   var ou=orderUrl(n,d,a,$("nt").value.trim());
   if(ou)m+="\n\nتفاصيل الطلب بالصور:\n"+ou;
-  sync("order",{name:n,phone:d,orderType:TYPE,table:TBL||"",payment:py,address:del?a:"",lat:PIN?PIN.lat:"",lng:PIN?PIN.lng:"",order:m,total:s[1]});
+  sync("order",{name:n,orderType:TYPE,payment:py,items:Object.keys(C).map(function(k){return nm(C[k].c,C[k].i)+" × "+C[k].q}).join("، "),total:s[1]});
   L=sv;
   window.open("https://wa.me/"+P+"?text="+encodeURIComponent(m),"_blank");
 };
