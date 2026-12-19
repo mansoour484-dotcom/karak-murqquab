@@ -119,6 +119,37 @@ footer a{color:#f6e7c8}
 .soc a{display:block;width:52px;height:52px;border-radius:14px}
 .soc a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .soc img{display:block;width:100%;height:100%}
+.tls{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding-top:8px}
+.tl{position:relative;aspect-ratio:1/1;border-radius:20px;overflow:hidden;border:0;padding:0;cursor:pointer;background:var(--line);color:#fff;text-align:start;box-shadow:0 2px 8px rgba(43,23,12,.18);font:inherit}
+.tl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.tl:active img{transform:scale(1.04)}
+.tl::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(30,15,8,.88),rgba(30,15,8,0) 62%)}
+.tl .tt{position:absolute;inset-inline:14px;bottom:12px;z-index:1;display:flex;flex-direction:column;gap:2px}
+.tl b{font:700 19px/1.2 "Reem Kufi",Tajawal,sans-serif}
+.tl small{opacity:.85;font-size:13px}
+.tl:focus-visible,.cd:focus-visible,.bk:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.gr{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:8px}
+@media(min-width:600px){.gr,.tls{grid-template-columns:repeat(3,1fr)}}
+.cd{display:flex;flex-direction:column;text-align:start;padding:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);color:inherit;font:inherit;cursor:pointer;box-shadow:0 1px 3px rgba(43,23,12,.08)}
+.cd .im{display:block;position:relative;aspect-ratio:1/1;background:var(--line)}
+.cd img{display:block;width:100%;height:100%;object-fit:cover}
+.cd .np{position:absolute;inset:0;display:grid;place-items:center}
+.cd .np svg{width:42%;opacity:.45}
+.cd .pl{position:absolute;inset-inline-end:8px;bottom:8px;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--on);display:grid;place-items:center;font:700 22px/1 Tajawal,sans-serif;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.cd .tx{display:flex;flex-direction:column;gap:3px;padding:10px 12px 12px;flex:1}
+.cd .nm{font-weight:700;font-size:15px;line-height:1.35}
+.cd .ct{font-size:12px;color:var(--mute)}
+.cd .pp{margin-top:auto;color:var(--brand);font-weight:700}
+.cd .pp small{font-weight:500;color:var(--mute);font-size:12px}
+.cd.un{opacity:.55;cursor:not-allowed}
+.chd{display:flex;align-items:center;gap:10px;margin-top:8px}
+.chd h2{flex:1;margin:0}
+.bk{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);background:var(--card);color:var(--brand);display:grid;place-items:center;cursor:pointer;padding:0}
+.bk svg{width:22px;height:22px}
+[dir="ltr"] .bk svg{transform:scaleX(-1)}
+.chip[aria-current="true"]{background:var(--gold);color:var(--on);border-color:var(--gold);font-weight:700}
+.rt{margin-top:8px}
+[dir="ltr"] .hero h1{font-size:clamp(34px,10vw,52px)}
 </style>
 </head>
 <body>
@@ -216,20 +247,44 @@ function nm(c,i){return L=="en"?EN[D[c][0]][1][i]:D[c][2].split("\n")[i].split("
 function nrm(s){return String(s).toLowerCase().replace(/[\u064B-\u065F\u0640\s]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه")}
 var UN=[],DELOK=true;
 function unav(c,i){var a=nrm(D[c][2].split("\n")[i].split("|")[0]),e=nrm(EN[D[c][0]][1][i]);return UN.some(function(u){u=nrm(u);return u&&(u==a||u==e)})}
-function build(){
-  var nav="",html="";
-  D.forEach(function(c,ci){
-    var T=L=="en"?EN[c[0]][0]:c[1];
-    nav+='<a class="chip" href="#'+c[0]+'">'+T+'</a>';
-    html+='<section id="'+c[0]+'"><h2>'+T+'</h2>'+(c[0]=="hot"?'<p class="note">'+(L=="en"?"Oat, full-fat, skimmed and coconut milk available.":"متوفر حليب الشوفان، كامل الدسم، خالي الدسم وجوز الهند.")+'</p>':'')+'<img class="ph" alt="" loading="lazy" src="'+IMG[c[0]]+'"><ul>';
-    c[2].split("\n").forEach(function(l,ii){
-      var ps=l.split("|")[1].split("/"),ph=PH[c[0]+"_"+ii],un=unav(ci,ii);
-      html+='<li'+(un?' class="un"':'')+'><button type="button" class="row" data-c="'+ci+'" data-i="'+ii+'"'+(un?' disabled':'')+'>'+(ph?'<img class="th" alt="" loading="lazy" src="'+ph+'">':'')+'<span class="n">'+nm(ci,ii)+'</span><span class="pt">'+(un?(L=="en"?"Unavailable":"غير متوفر"):ps.join(" / ")+' <small>'+cur()+'</small>')+'</span></button></li>';
-    });
-    html+='</ul></section>';
-  });
-  $("nav").innerHTML=nav;$("m").innerHTML=html;
+var CUR=-1,Q="";
+var REP={hot:2,tea:0,cold:4,acai:0,shake:0,juice:0,mix:0,slush:4,sweet:1,jab:0,par:12,shw:1,wrap:1,bur:0,bs:0,cmb:0,clb:0,brk:0,diet:0,ind:0,dyn:0,plt:2,spc:0};
+var CUP='<svg viewBox="0 0 64 64" fill="none" stroke="#4a2a17" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 6c-4 5 4 7 0 13M36 6c-4 5 4 7 0 13"/><path d="M10 30h40v6c0 9-8 16-20 16S10 45 10 36z"/><path d="M50 33h4a5 5 0 010 10h-5"/><path d="M8 58h44"/></svg>';
+function repImg(ci){var id=D[ci][0],n=D[ci][2].split("\n").length;if(REP[id]!=null&&PH[id+"_"+REP[id]])return PH[id+"_"+REP[id]];for(var i=0;i<n;i++)if(PH[id+"_"+i])return PH[id+"_"+i];return IMG[id]}
+function card(ci,ii,showCat){
+  var c=D[ci],id=c[0],ps=c[2].split("\n")[ii].split("|")[1].split("/"),ph=PH[id+"_"+ii],un=unav(ci,ii);
+  return '<button type="button" class="cd'+(un?' un':'')+'" data-c="'+ci+'" data-i="'+ii+'"'+(un?' disabled':'')+'><span class="im">'+(ph?'<img alt="" loading="lazy" src="'+ph+'">':'<span class="np">'+CUP+'</span>')+(un?'':'<span class="pl" aria-hidden="true">+</span>')+'</span><span class="tx"><span class="nm">'+nm(ci,ii)+'</span>'+(showCat?'<span class="ct">'+(L=="en"?EN[id][0]:c[1])+'</span>':'')+'<span class="pp">'+(un?(L=="en"?"Unavailable":"غير متوفر"):ps.join(" / ")+' <small>'+cur()+'</small>')+'</span></span></button>';
 }
+function render(){
+  var h="",en=L=="en",q=nrm(Q);
+  document.querySelectorAll(".chip").forEach(function(a){a.setAttribute("aria-current",String(a.dataset.id==(CUR<0?"home":D[CUR][0])))});
+  if(q){
+    var n=0;h='<h2 class="rt">'+(en?"Search results":"نتائج البحث")+'</h2><div class="gr">';
+    D.forEach(function(c,ci){c[2].split("\n").forEach(function(l,ii){if(nrm(l.split("|")[0]).indexOf(q)>-1||nrm(EN[c[0]][1][ii]).indexOf(q)>-1){h+=card(ci,ii,true);n++}})});
+    h+='</div>';$("e").style.display=n?"none":"block";
+  }else{
+    $("e").style.display="none";
+    if(CUR<0){
+      h='<div class="tls">'+D.map(function(c,ci){return'<button type="button" class="tl" data-go="'+ci+'"><img alt="" loading="lazy" src="'+repImg(ci)+'"><span class="tt"><b>'+(en?EN[c[0]][0]:c[1])+'</b><small>'+c[2].split("\n").length+(en?" items":" صنف")+'</small></span></button>'}).join("")+'</div>';
+    }else{
+      var c=D[CUR],n2=c[2].split("\n").length,g="";
+      for(var i=0;i<n2;i++)g+=card(CUR,i,false);
+      h='<div class="chd"><button type="button" class="bk" aria-label="'+(en?"Back to categories":"الرجوع للأقسام")+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button><h2>'+(en?EN[c[0]][0]:c[1])+'</h2></div>'+(c[0]=="hot"?'<p class="note">'+(en?"Oat, full-fat, skimmed and coconut milk available.":"متوفر حليب الشوفان، كامل الدسم، خالي الدسم وجوز الهند.")+'</p>':'')+'<div class="gr">'+g+'</div>';
+    }
+  }
+  $("m").innerHTML=h;
+  var a=document.querySelector('.chip[aria-current="true"]');if(a&&a.scrollIntoView){try{a.scrollIntoView({inline:"center",block:"nearest"})}catch(e){}}
+}
+function toBar(){var t=document.querySelector(".hero").offsetHeight+($("cbn").style.display=="block"?$("cbn").offsetHeight:0);window.scrollTo(0,t)}
+function route(ns){var id=location.hash.slice(1),ci=-1;D.forEach(function(c,j){if(c[0]==id)ci=j});CUR=ci;Q="";$("s").value="";render();if(!ns)toBar()}
+function goHash(id){if(location.hash.slice(1)==id)route();else location.hash=id}
+function build(){
+  var en=L=="en";
+  $("nav").innerHTML='<a class="chip" href="#home" data-id="home">'+(en?"All categories":"كل الأقسام")+'</a>'+D.map(function(c){return'<a class="chip" href="#'+c[0]+'" data-id="'+c[0]+'">'+(en?EN[c[0]][0]:c[1])+'</a>'}).join("");
+  render();
+}
+window.addEventListener("hashchange",function(){route()});
+$("nav").addEventListener("click",function(e){var a=e.target.closest(".chip");if(!a)return;e.preventDefault();goHash(a.dataset.id)});
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return"&#"+c.charCodeAt(0)+";"})}
 // الإضافات: غيّر الرقم الأخير في كل خيار إلى سعر الإضافة بالدرهم (0 = مجاني ولا يظهر له سعر)
 var OG={
@@ -342,7 +397,7 @@ function draw(){
 function setLang(l){
   L=l;document.documentElement.lang=l;document.documentElement.dir=l=="en"?"ltr":"rtl";
   document.querySelectorAll("[data-en]").forEach(function(e){if(!e.dataset.ar)e.dataset.ar=e.textContent;e.textContent=l=="en"?e.dataset.en:e.dataset.ar});
-  $("s").placeholder=l=="en"?"Search the menu…":"ابحث في القائمة…";$("s").value="";
+  $("s").placeholder=l=="en"?"Search the menu…":"ابحث في القائمة…";$("s").value="";Q="";
   $("cn").placeholder=l=="en"?"Your name":"اسمك";$("ad").placeholder=l=="en"?"Building, floor, apartment":"المبنى، الدور، الشقة";$("lg").textContent=l=="en"?"العربية":"English";
   document.title=l=="en"?"Karak Murqquab Cafe | Menu & Order":"مقهى كرك مرقب | القائمة والطلب";
   build();draw();
@@ -389,7 +444,11 @@ $("ml").onclick=function(){
     $("ce").textContent="";if(MAP){pin(q.lat,q.lng);MAP.panTo(q)}else PIN=q;
   },function(){$("ce").textContent=L=="en"?"Could not get your location.":"تعذر تحديد موقعك."},{enableHighAccuracy:true,timeout:10000});
 };
-$("m").addEventListener("click",function(e){var b=e.target.closest(".row");if(!b)return;openDetail(+b.dataset.c,+b.dataset.i)});
+$("m").addEventListener("click",function(e){
+  var t=e.target.closest("[data-go]");if(t){goHash(D[+t.dataset.go][0]);return}
+  if(e.target.closest(".bk")){goHash("home");return}
+  var b=e.target.closest(".cd");if(b&&!b.disabled)openDetail(+b.dataset.c,+b.dataset.i);
+});
 $("ci").addEventListener("click",function(e){
   var b=e.target.closest(".q");if(!b)return;
   var x=C[b.dataset.k];x.q+=+b.dataset.d;if(x.q<1)delete C[b.dataset.k];draw();
@@ -429,16 +488,7 @@ $("snd").onclick=function(){
   L=sv;
   window.open("https://wa.me/"+P+"?text="+encodeURIComponent(m),"_blank");
 };
-$("s").addEventListener("input",function(){
-  var v=this.value.trim().toLowerCase(),any=false;
-  document.querySelectorAll("section").forEach(function(sec){
-    var n=0;sec.querySelectorAll("li").forEach(function(li){
-      var ok=!v||li.textContent.toLowerCase().indexOf(v)>-1;li.style.display=ok?"":"none";if(ok)n++;
-    });
-    sec.style.display=n?"":"none";if(n)any=true;
-  });
-  $("e").style.display=any?"none":"block";
-});
+$("s").addEventListener("input",function(){var had=!!Q.trim();Q=this.value;render();if(Q.trim()&&!had)toBar()});
 function enc(o){return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
 function dec(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";return JSON.parse(decodeURIComponent(escape(atob(s))))}
 function orderUrl(n,d,a,nt){
@@ -474,6 +524,7 @@ function showOrder(d){
 setLang("ar");
 try{fetch("settings.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j)return;UN=Array.isArray(j.unavailable)?j.unavailable:[];DELOK=j.delivery!==false;build();draw()}).catch(function(){})}catch(e){}
 setInterval(hours,60000);
+route(true);
 var qo=(location.search.match(/[?&]o=([^&]+)/)||[])[1];if(qo){try{showOrder(dec(qo))}catch(e){}}
 </script>
 </body>
